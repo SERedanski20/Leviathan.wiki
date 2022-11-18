@@ -2,7 +2,7 @@
 
 <hr>
 
-<h2>Table of content</h2>
+<h2>💡 Table of content</h2>
 
 <ul>
   <li><a href="https://github.com/SERedanski20/Leviathan/wiki/About">About</a>
