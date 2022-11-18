@@ -1,7 +1,7 @@
 
 <hr>
 
-<h2>💡Table of content: </h2>
+<h2>💡 Table of content: </h2>
 
 <ul>
   <li><a href="https://github.com/SYSolakov20/onsens/wiki/About">About</a>
