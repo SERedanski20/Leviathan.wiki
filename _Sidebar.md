@@ -6,7 +6,7 @@
     </ul>
   </li>
   </li>
-    <li><a href="https://github.com/SERedanski20/onsens/wiki/Documentation">Documentation</a></li>
+    <li><a href="https://github.com/SERedanski20/Leviathan/wiki/Documentation">Documentation</a></li>
   <ul>
     	<li>Documentation</li>
         <li>Presentation</li>
