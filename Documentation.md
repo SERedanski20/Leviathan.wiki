@@ -6,7 +6,7 @@
 ></ol>
 >You can find a link for our Documentation in our README.md
 
-## 📄 Our Presentation
+## 📄 Presentation
 You can find our Presentation in our README.md
 
 ## 📄 Quality assurance
