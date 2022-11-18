@@ -1,7 +1,7 @@
-## 📋Summary of the project
+## 📋 Summary of the project
 <i>This repo is all about our Educational Travelling Project. Our task was to create a game or an application in C++.</i>
 
-## 👋Team Members
+## 👋 Team Members
 
 <table>
  <tr>
