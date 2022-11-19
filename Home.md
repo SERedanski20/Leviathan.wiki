@@ -1,4 +1,6 @@
-
+<p align = "center">
+  <img src="https://cdn.discordapp.com/attachments/910263001137963019/1043550827593343036/logo-removebg-preview_2.png" width="500px"/>
+</p>
 
 <hr>
 
