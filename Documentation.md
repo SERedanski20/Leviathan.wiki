@@ -10,4 +10,4 @@
 You can find our Presentation in our README.md
 
 ## 📄 Quality assurance
-You can find our QA Unit Testing and our test cases in our README.md
+You can find our QA Documentation in our README.md
