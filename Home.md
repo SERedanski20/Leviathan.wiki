@@ -1,5 +1,5 @@
 <p align = "center">
-  <img src="https://cdn.discordapp.com/attachments/910263001137963019/1043550827593343036/logo-removebg-preview_2.png" width="500px"/>
+  <img src="https://media.discordapp.net/attachments/1037452048054104064/1043911452622332055/A_letter_tech_logo-removebg-preview.png" width="500px"/>
 </p>
 
 <hr>
